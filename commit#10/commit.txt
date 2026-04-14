@@ -1,0 +1,1 @@
+feat: finalize landing page with polished ui and interactions

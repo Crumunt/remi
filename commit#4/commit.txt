@@ -1,0 +1,1 @@
+style: improve hero visuals and add wave shape
